@@ -1,0 +1,9 @@
+body { background-color: #2b2b2b; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+#board { width: 400px; height: 400px; display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); border: 2px solid #111; }
+.square { display: flex; justify-content: center; align-items: center; font-size: 2rem; font-weight: bold; cursor: pointer; }
+.square.light { background-color: #f0d9b5; }
+.square.dark { background-color: #b58863; }
+.piece { cursor: grab; user-select: none; }
+.piece[data-color="w"] { color: white; text-shadow: 1px 1px 2px black; }
+.piece[data-color="b"] { color: black; text-shadow: 1px 1px 2px white; }
+.selected { background-color: rgba(20, 85, 30, 0.5) !important; }
